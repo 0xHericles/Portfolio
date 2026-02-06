@@ -13,51 +13,35 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Toukoum Portfolio",
-  description: "Interactive portfolio with an AI-powered Memoji that answers questions about me, my skills, and my experience",
+  title: "Portfolio",
+  description: "Interactive portfolio with an AI digital twin that answers questions about me",
   keywords: [
-    "Toukoum", 
     "Portfolio", 
-    "Developer", 
     "AI", 
     "Interactive", 
-    "Memoji", 
-    "Web Development",
-    "Full Stack",
-    "Next.js",
-    "React"
+    "Digital Twin",
   ],
   authors: [
     {
-      name: "Toukoum",
-      url: "https://toukoum.fr",
+      name: "Héricles Emanuel",
+      url: "https://hericl.es",
     },
   ],
-  creator: "Toukoum",
+  creator: "Héricles",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://toukoum.fr",
-    title: "Toukoum Portfolio",
-    description: "Interactive portfolio with an AI-powered Memoji that answers questions about me",
-    siteName: "Toukoum Portfolio",
+    url: "https://hericl.es",
+    title: "Héricles Emanuel",
+    description: "AI Engineer, creator and musician.",
+    siteName: "Héricles Emanuel",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Toukoum Portfolio",
-    description: "Interactive portfolio with an AI-powered Memoji that answers questions about me",
-    creator: "@toukoum",
-  },
-  icons: {
-    icon: [
-      {
-        url: "/favicon.svg",
-        sizes: "any",
-      }
-    ],
-    shortcut: "/favicon.svg?v=2",
-    apple: "/apple-touch-icon.svg?v=2",
-  },
+    title: "Héricles Emanuel",
+    description: "AI Engineer, creator and musician.",
+    creator: "@0xHericles",
+  }
 };
 
 export default function RootLayout({
@@ -79,7 +63,7 @@ export default function RootLayout({
       >
         <ThemeProvider
           attribute="class"
-          defaultTheme="light"
+          defaultTheme="dark"
           enableSystem={false}
         >
           <main className="flex min-h-screen flex-col">

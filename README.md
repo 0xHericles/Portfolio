@@ -31,6 +31,7 @@ Want to run this project locally? Here's what you need:
 - **pnpm** package manager
 - **OpenAI API token** (for AI chat functionality)
 - **GitHub token** (for GitHub integration features)
+- **Vapi API key** (optional, for voice call feature with 11labs)
 
 ### Setup
 1. **Clone the repository**
@@ -45,10 +46,14 @@ Want to run this project locally? Here's what you need:
    ```
 
 3. **Environment variables**
-   Create a `.env` file in the root directory:
+   Create a `.env.local` file in the root directory:
    ```env
    OPENAI_API_KEY=your_openai_api_key_here
    GITHUB_TOKEN=your_github_token_here
+   
+   # Optional: For voice call feature
+   NEXT_PUBLIC_VAPI_PUBLIC_KEY=your_vapi_public_key_here
+   NEXT_PUBLIC_VAPI_ASSISTANT_ID=your_assistant_id_here
    ```
 
 4. **Run the development server**
@@ -62,6 +67,10 @@ Want to run this project locally? Here's what you need:
 ### Getting your **tokens**
 - **OpenAI API Key**: Get it from [platform.openai.com](https://platform.openai.com/api-keys)
 - **GitHub Token**: Generate one at [github.com/settings/tokens](https://github.com/settings/personal-access-tokens) with repo access
+- **Vapi Setup**: See [VAPI_SETUP.md](./VAPI_SETUP.md) for detailed instructions on setting up voice calling with 11labs
+
+### Voice Call Feature 🎙️
+The portfolio includes a voice call feature powered by Vapi and 11labs. Click the phone button in the chat interface to have a voice conversation! See [VAPI_SETUP.md](./VAPI_SETUP.md) for setup instructions.
 
 
 

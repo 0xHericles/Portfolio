@@ -87,7 +87,7 @@ const chatBubbleMessageVariants = cva("", {
     variant: {
       received:
         "text-secondary-foreground rounded-lg py-2",
-      sent: "p-2 px-5 bg-[#007AFF] text-primary-foreground rounded-3xl",
+      sent: "p-2 px-5 border border-orange-400/30 text-white/80 rounded-md",
     },
     layout: {
       default: "",
